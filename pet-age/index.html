@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>犬・猫の年齢換算｜人間だと何歳？環境省と獣医師広報板の2つの表で計算</title>
+<meta name="description" content="犬（小型・中型／大型）と猫の誕生日を入れると、今日の年齢と人間の年齢に換算した目安を、環境省のパンフレットと獣医師広報板の2つの公表表で並べて表示します。早見表つき。入力した日付は端末の中だけで計算し、送信しません。">
+<link rel="stylesheet" href="../style.css">
+<link rel="canonical" href="https://uchinoko-days.com/pet-age/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="うちの子Days">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="犬・猫の年齢換算｜人間だと何歳？環境省と獣医師広報板の2つの表で計算">
+<meta property="og:description" content="犬と猫の誕生日から、人間の年齢に換算した目安を2つの公表表で並べて表示します。早見表つき。">
+<meta property="og:url" content="https://uchinoko-days.com/pet-age/">
+<meta property="og:image" content="https://uchinoko-days.com/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://uchinoko-days.com/ogp.png">
+<meta name="twitter:title" content="犬・猫の年齢換算｜人間だと何歳？">
+<meta name="twitter:description" content="犬と猫の誕生日から、人間の年齢に換算した目安を環境省と獣医師広報板の2つの表で表示します。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "犬・猫の年齢換算",
+  "url": "https://uchinoko-days.com/pet-age/",
+  "description": "犬（小型・中型／大型）と猫の誕生日から、今日の年齢と人間の年齢に換算した目安を、環境省のパンフレットと獣医師広報板の2つの公表表で並べて表示します。",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web",
+  "inLanguage": "ja",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <p class="site-nav"><a href="/">うちの子Days</a> ｜ 犬・猫の年齢換算</p>
+  <header class="page-head">
+    <h1>犬・猫の年齢換算</h1>
+    <p class="lead">誕生日を入れると、今日の年齢（○歳○か月）と、人間の年齢に換算した目安が出ます。換算には2つの公表表を使い、結果を並べて表示します。</p>
+  </header>
+</div>
+
+<main class="wrap">
+
+  <section class="card">
+    <h2><span class="h-mark">計算</span> 誕生日から換算する</h2>
+    <div class="row">
+      <label for="pet-type">種類</label>
+      <select id="pet-type">
+        <option value="small">犬（小型犬・中型犬）</option>
+        <option value="large">犬（大型犬）</option>
+        <option value="cat">猫</option>
+      </select>
+    </div>
+    <div class="row">
+      <label for="birth-date">誕生日</label>
+      <input type="date" id="birth-date">
+      <label for="ref-date">基準日</label>
+      <input type="date" id="ref-date">
+      <button type="button" id="calc-btn">換算する</button>
+    </div>
+    <p class="note">基準日はふだん今日のままで構いません（誕生日当日の換算を見たいときなどに変えられます）。入力した日付は、この端末の中だけで計算します。どこにも送信・保存しません。</p>
+    <p class="error" id="error" hidden></p>
+    <div id="result" class="result" hidden>
+      <div class="big-age">
+        <span class="sub">今日の年齢</span>
+        <span class="num" id="pet-age-num"></span>
+        <span class="unit" id="pet-age-unit"></span>
+      </div>
+      <p class="hint" id="pet-age-detail"></p>
+      <div class="compare-grid">
+        <div class="compare-box">
+          <p class="label">環境省の表で換算すると</p>
+          <p class="value" id="moe-value">—</p>
+          <p class="sub" id="moe-sub"></p>
+        </div>
+        <div class="compare-box">
+          <p class="label">獣医師広報板の表で換算すると</p>
+          <p class="value" id="vets-value">—</p>
+          <p class="sub" id="vets-sub"></p>
+        </div>
+      </div>
+      <p class="fineprint">2つの表は、とくに1〜2歳の値が違います。どちらも「目安」の表なので、このツールでは両方を並べて表示しています。表の年齢と年齢の間は、前後の値を月の数で案分した目安です。</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="h-mark">早見表</span> 犬・猫と人間の年齢 早見表</h2>
+    <h3>環境省の表</h3>
+    <p class="hint">環境省パンフレット「捨てず 増やさず 飼うなら一生」の「人間の年齢に換算した犬・猫の年齢の目安」です。小型犬・中型犬と猫は同じ列で、2歳からは1年に4歳ずつ、大型犬は1歳から1年に7歳ずつ増えます。パンフレットには、品種や飼育環境などによって違うと注記されています。1歳未満の値はありません。</p>
+    <div class="table-wrap"><table class="list" id="moe-table"></table></div>
+    <h3>獣医師広報板の表</h3>
+    <p class="hint">獣医師広報板（www.vets.ne.jp）の「犬・猫と人間の年齢換算表」（平成21年版）です。小型犬・中型犬と猫は生後1か月から20年まで、大型犬は1年から13年までの値があります。獣医師広報板は、情報は大まかなもので参考程度に使うよう注意しています。</p>
+    <div class="table-wrap"><table class="list" id="vets-table"></table></div>
+  </section>
+
+  <section class="card">
+    <h2><span class="h-mark">出典</span> 出典と計算の方法</h2>
+    <ul class="plain">
+      <li>環境省パンフレット「捨てず 増やさず 飼うなら一生」（平成25年9月・平成27年3月 第2版）「人間の年齢に換算した犬・猫の年齢の目安」— <a href="https://www.env.go.jp/nature/dobutsu/aigo/2_data/pamph/h2706f.html" rel="noopener">環境省のページ</a></li>
+      <li>獣医師広報板(www.vets.ne.jp)「犬・猫と人間の年齢換算表」（平成21年版）— <a href="https://www.vets.ne.jp/age/pc/" rel="noopener">獣医師広報板のページ</a></li>
+      <li>計算の方法：このページのプログラムの中に、出典の表の値をそのままデータとして持っています。○歳○か月のときは、表の前後の値の間を月の数で案分し、四捨五入した目安を表示します。表の範囲の外（環境省の表で1歳未満・17歳超、獣医師広報板の表で範囲外の年齢）は換算せず、その旨を表示します。</li>
+      <li>大型犬と小型犬・中型犬の分け方は、2つの表とも体重などを示していません。迷うときは、両方を選んで見比べてください。</li>
+    </ul>
+    <div class="tool-link-box">
+      <p>命日からの日付（月命日・四十九日・一周忌の目安）を計算するツールはこちら → <a href="/meinichi/">命日からの日付計算</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="disclaimer"><strong>ご注意：</strong>換算結果はすべて目安です。出典の表に基づく計算で、健康状態や寿命を示すものではありません。健康のことは、かかりつけの獣医師に相談してください。</p>
+    <p class="sources">データ出典：環境省パンフレット「捨てず 増やさず 飼うなら一生」、獣医師広報板「犬・猫と人間の年齢換算表」（平成21年版）。うちの子Daysは独立したサイトで、出典元とは関係ありません。</p>
+    <p class="copy">うちの子Days</p>
+  </div>
+</footer>
+
+<script src="pet-age.js"></script>
+</body>
+</html>

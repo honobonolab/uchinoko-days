@@ -1,0 +1,12 @@
+# うちの子Days
+
+> うちの子Days (https://uchinoko-days.com) is a free Japanese website with two browser-based calculators for people who live with, or have lost, a dog or cat. The pet age calculator converts a dog's or cat's age into a human-age equivalent using two published tables — the Ministry of the Environment pamphlet "Sutezu Fuyasazu Kau nara Issho" and the Veterinary Board (vets.ne.jp) age conversion table — and shows both results side by side. The memorial date calculator takes the date of a pet's death and lists the monthly anniversary (tsuki-meinichi), the 49th day, the 100th day, and the 1st, 3rd and 7th annual memorial dates, all labelled as approximate dates. The site covers dates and records only; it does not give instructions for religious rites or ceremonies. All calculations run on the visitor's device; entered dates are never sent or stored.
+
+## Tools
+
+- [Pet Age Calculator](https://uchinoko-days.com/pet-age/): Enter a dog's (small/medium or large) or cat's birthday to get its current age and the human-age equivalent under both published tables, with full reference tables. (Japanese)
+- [Memorial Date Calculator](https://uchinoko-days.com/meinichi/): Enter the date of death to list the monthly anniversaries and the 49th day, 100th day, and 1st / 3rd / 7th annual memorial dates as approximate dates, with an explanation of how the counting works and how to keep the dates in a record. (Japanese)
+
+## Top page
+
+- [うちの子Days](https://uchinoko-days.com/): Entry page for the two calculators, with notes on the data sources used. (Japanese)

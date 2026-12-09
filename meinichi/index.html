@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ペットの命日計算｜月命日・四十九日・一周忌の目安日を命日から計算</title>
+<meta name="description" content="命日（亡くなった日）を入れると、月命日・四十九日・百か日・一周忌・三回忌・七回忌の目安日を一覧で出します。月命日の数え方の考え方も説明します。日付はすべて目安です。入力した日付は端末の中だけで計算し、送信しません。">
+<link rel="stylesheet" href="../style.css">
+<link rel="canonical" href="https://uchinoko-days.com/meinichi/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="うちの子Days">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="ペットの命日計算｜月命日・四十九日・一周忌の目安日を命日から計算">
+<meta property="og:description" content="命日を入れると、月命日・四十九日・百か日・一周忌などの目安日を一覧で出します。日付はすべて目安です。">
+<meta property="og:url" content="https://uchinoko-days.com/meinichi/">
+<meta property="og:image" content="https://uchinoko-days.com/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://uchinoko-days.com/ogp.png">
+<meta name="twitter:title" content="ペットの命日計算｜月命日・四十九日・一周忌の目安日">
+<meta name="twitter:description" content="命日から、月命日・四十九日・百か日・一周忌などの目安日を計算します。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "ペットの命日計算",
+  "url": "https://uchinoko-days.com/meinichi/",
+  "description": "命日（亡くなった日）を入れると、月命日・四十九日・百か日・一周忌・三回忌・七回忌の目安日を一覧で出します。日付はすべて目安です。",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web",
+  "inLanguage": "ja",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  }
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <p class="site-nav"><a href="/">うちの子Days</a> ｜ 命日からの日付計算</p>
+  <header class="page-head">
+    <h1>命日からの日付計算</h1>
+    <p class="lead">命日（亡くなった日）を入れると、月命日と節目の日の目安を一覧で出します。ここで出す日付はすべて「目安」です。このページは日付の計算だけを行います。</p>
+  </header>
+</div>
+
+<main class="wrap">
+
+  <section class="card">
+    <h2><span class="h-mark">計算</span> 命日から計算する</h2>
+    <div class="row">
+      <label for="death-date">命日（亡くなった日）</label>
+      <input type="date" id="death-date">
+      <button type="button" id="calc-btn">日付を出す</button>
+    </div>
+    <p class="note">入力した日付は、この端末の中だけで計算します。どこにも送信・保存しません。</p>
+    <p class="error" id="error" hidden></p>
+    <div id="result" hidden>
+      <p class="hint" id="elapsed"></p>
+      <h3>節目の日（目安）</h3>
+      <div class="table-wrap">
+        <table class="list">
+          <thead><tr><th>節目</th><th>日付（目安）</th><th>数え方</th></tr></thead>
+          <tbody id="milestone-body"></tbody>
+        </table>
+      </div>
+      <h3>月命日（目安）</h3>
+      <p class="hint">これからの月命日を12回分出します。</p>
+      <div class="table-wrap">
+        <table class="list">
+          <thead><tr><th>回数</th><th>日付（目安）</th></tr></thead>
+          <tbody id="monthly-body"></tbody>
+        </table>
+      </div>
+      <p class="fineprint">日付はすべて目安です。実際の日取りは、ご家庭の事情に合わせて決めるものです。</p>
+    </div>
+    <!-- 商品導線プレースホルダ（採用16「うちの子メモリアルノート」出品後に、結果の下へ導線枠を接続する。それまで実リンクは張らない）
+    <div class="product-box">
+      <p><strong>うちの子メモリアルノート</strong> — 月命日の記録を月ごとに書き残すためのノートです。<span class="badge">準備中</span></p>
+    </div>
+    -->
+  </section>
+
+  <section class="card">
+    <h2><span class="h-mark">数え方</span> 月命日と節目の数え方</h2>
+    <h3>月命日とは</h3>
+    <p>月命日は、命日と同じ「日」の、毎月の日付のことです。たとえば命日が4月10日なら、月命日は毎月10日です。命日の翌月から数えます。12回目の月命日は、一周忌と同じ日になります。命日が月末（31日など）で、その日がない月は、その月の末日を目安として表示します（例：1月31日が命日の場合、2月の月命日は2月末日）。</p>
+    <h3>四十九日・百か日の数え方</h3>
+    <p>四十九日と百か日は、命日を「1日目」として数えます。四十九日は命日から48日後、百か日は命日から99日後の日付です。命日当日を数に入れるかどうかで1日ずれる数え方もあるため、このサイトの日付は目安として表示しています。</p>
+    <h3>一周忌・三回忌・七回忌の数え方</h3>
+    <p>一周忌は命日から1年後の同じ日付（祥月命日）です。三回忌は2年後、七回忌は6年後の同じ日付で、「○回忌」の数字から1を引いた年数だけ後の日になります。命日が2月29日の場合、うるう年でない年は2月28日を目安として表示します。</p>
+    <h3>記録の付け方</h3>
+    <p>節目の日は、年がたつほど数え直す場面が増えます。命日と、計算した節目の日をノートや手帳に書き写しておくと、その都度確かめられます。写真や、好きだったもの・よくいた場所のような、その子についての記録も一緒に残しておくと、あとから見返せます。</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="h-mark">関連</span> もうひとつのツール</h2>
+    <div class="tool-link-box">
+      <p>犬・猫の年齢を人間の年齢に換算するツールはこちら → <a href="/pet-age/">犬・猫の年齢換算</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="disclaimer"><strong>ご注意：</strong>このページの日付は、一般的な数え方による目安です。数え方には地域やご家庭による違いがあり、実際の日取りはご家庭ごとに決めるものです。このページでは日付の計算と記録の案内だけを行い、儀式や作法の案内はしていません。供養の形はご家庭や信仰によって異なります。ここでは日付の目安だけをお伝えします。</p>
+    <p class="sources">計算方法：月命日＝命日と同じ日付の毎月（ない月は末日）、四十九日＝命日を1日目として49日目、百か日＝同100日目、一周忌＝1年後の祥月命日、三回忌＝2年後、七回忌＝6年後。計算はすべて利用者の端末の中で行い、入力した日付を送信・保存することはありません。</p>
+    <p class="copy">うちの子Days</p>
+  </div>
+</footer>
+
+<script src="meinichi.js"></script>
+</body>
+</html>
