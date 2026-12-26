@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>犬・猫の年齢換算｜人間だと何歳？環境省と獣医師広報板の2つの表で計算</title>
-<meta name="description" content="犬（小型・中型／大型）と猫の誕生日を入れると、今日の年齢と人間の年齢に換算した目安を、環境省のパンフレットと獣医師広報板の2つの公表表で並べて表示します。早見表つき。入力した日付は端末の中だけで計算し、送信しません。">
+<title>犬・猫の年齢計算｜生後4か月や1歳は人間だと何歳？早見表付き</title>
+<meta name="description" content="誕生日から犬と猫の年齢を計算。小型犬・中型犬、大型犬、猫に分け、環境省と獣医師広報板の換算結果を比較できます。生後3〜9か月の早見表付き。">
 <link rel="stylesheet" href="../style.css">
 <meta name="theme-color" content="#4a3826">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -14,14 +14,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="うちの子Days">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:title" content="犬・猫の年齢換算｜人間だと何歳？環境省と獣医師広報板の2つの表で計算">
-<meta property="og:description" content="犬と猫の誕生日から、人間の年齢に換算した目安を2つの公表表で並べて表示します。早見表つき。">
+<meta property="og:title" content="犬・猫の年齢計算｜生後4か月や1歳は人間だと何歳？早見表付き">
+<meta property="og:description" content="誕生日から犬と猫の年齢を計算。小型犬・中型犬、大型犬、猫に分け、環境省と獣医師広報板の換算結果を比較できます。生後3〜9か月の早見表付き。">
 <meta property="og:url" content="https://uchinoko-days.com/pet-age/">
 <meta property="og:image" content="https://uchinoko-days.com/ogp.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://uchinoko-days.com/ogp.png">
-<meta name="twitter:title" content="犬・猫の年齢換算｜人間だと何歳？">
-<meta name="twitter:description" content="犬と猫の誕生日から、人間の年齢に換算した目安を環境省と獣医師広報板の2つの表で表示します。">
+<meta name="twitter:title" content="犬・猫の年齢計算｜生後4か月や1歳は人間だと何歳？早見表付き">
+<meta name="twitter:description" content="誕生日から犬と猫の年齢を計算。小型犬・中型犬、大型犬、猫に分け、環境省と獣医師広報板の換算結果を比較できます。生後3〜9か月の早見表付き。">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,12 +40,13 @@
   }
 }
 </script>
+<style>.row input,.row select{max-width:100%;box-sizing:border-box}.compare-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}#puppy th,#puppy td{white-space:normal;padding:7px 4px}</style>
 </head>
 <body>
 <div class="wrap">
   <p class="site-nav"><a href="/">うちの子Days</a> ｜ 犬・猫の年齢換算</p>
   <header class="page-head">
-    <h1>犬・猫の年齢換算</h1>
+    <h1>犬・猫の年齢計算と人間の年齢早見表</h1>
     <p class="lead">誕生日を入れると、今日の年齢（○歳○か月）と、人間の年齢に換算した目安が出ます。換算には2つの公表表を使い、結果を並べて表示します。</p>
   </header>
 </div>
@@ -69,11 +70,12 @@
       <input type="date" id="ref-date">
       <button type="button" id="calc-btn">換算する</button>
     </div>
+    <p><a href="#puppy">誕生日が分からないときは月齢の早見表へ</a></p>
     <p class="note">基準日はふだん今日のままで構いません（誕生日当日の換算を見たいときなどに変えられます）。入力した日付は、この端末の中だけで計算します。どこにも送信・保存しません。</p>
     <p class="error" id="error" hidden></p>
     <div id="result" class="result" hidden>
       <div class="big-age">
-        <span class="sub">今日の年齢</span>
+        <span class="sub">基準日の年齢</span>
         <span class="num" id="pet-age-num"></span>
         <span class="unit" id="pet-age-unit"></span>
       </div>
@@ -94,6 +96,25 @@
     </div>
   </section>
 
+  <section class="card" id="puppy">
+    <h2>生後4か月の犬や猫は、人間だと何歳？</h2>
+    <p>小型犬・中型犬と猫なら、この計算機では<strong>約6歳</strong>が目安です。大型犬は参照した2つの表が1歳から始まるため、生後4か月の数値は出していません。</p>
+    <table class="list">
+      <caption>小型犬・中型犬と猫の月齢別の目安</caption>
+      <thead><tr><th scope="col">月齢</th><th scope="col">人間の年齢</th><th scope="col">算出方法</th></tr></thead>
+      <tbody><tr><th scope="row">3か月</th><td>5歳</td><td>公表値</td></tr>
+<tr><th scope="row">4か月</th><td>約6歳</td><td>月割り</td></tr>
+<tr><th scope="row">5か月</th><td>約8歳</td><td>月割り</td></tr>
+<tr><th scope="row">6か月</th><td>9歳</td><td>公表値</td></tr>
+<tr><th scope="row">7か月</th><td>約10歳</td><td>月割り</td></tr>
+<tr><th scope="row">8か月</th><td>約12歳</td><td>月割り</td></tr>
+<tr><th scope="row">9か月</th><td>13歳</td><td>公表値</td></tr></tbody>
+    </table>
+    <p class="hint">獣医師広報板の表では3か月で5歳、6か月で9歳です。4か月はその差の3分の1を5歳に足し、四捨五入しています。成長や健康の判断には使えません。</p>
+    <h3>1歳で換算結果が違うのはなぜ？</h3>
+    <p>小型犬・中型犬と猫の1歳は、環境省の表で15歳、獣医師広報板の表で17歳です。参照する表で目安が変わるため、年ごとの変化を見るときは同じ表で比べてください。</p>
+    <a href="#pet-type">種類と誕生日を選んで計算する</a>
+  </section>
   <section class="card">
     <h2><span class="h-mark">早見表</span> 犬・猫と人間の年齢 早見表</h2>
     <h3>環境省の表</h3>
